@@ -124,3 +124,12 @@ torchrun --nproc_per_node=2 tests/gpu/trainers/preference/test_smpo_fsdp.py   # 
 - **Elsewhere:** read [Levers that do not help at these shapes](agent-docs/optimization/README.md#levers-that-do-not-help-at-these-shapes) before tuning throughput; router balancing and its `bias_update` export contract live in [Callbacks → MoE balancing modes](agent-docs/training-methods/callbacks.md#moe-balancing-modes), checkpoint-tool flags in [Scripts → Post-training scripts](agent-docs/reference/scripts-reference.md#post-training-scripts), per-family quirks on the [family pages](agent-docs/models/README.md#per-family-pages).
 
 Everything else starts at [agent-docs/README.md](agent-docs/README.md) (the agent index) or [human-docs/README.md](human-docs/README.md) (the human guide).
+
+
+## Cloud and AI architecture defaults
+
+- For new applications and significant refactors, compare Cloudflare native with AWS native using the latest generally available AWS Amplify generation (Gen 3 once confirmed generally available) and complementary AWS services. Verify current support in official documentation.
+- Choose one primary cloud per application. Prefer its managed or serverless services for web and mobile backends, hosting, APIs, identity, databases, storage, caching, jobs, queues, retrieval, networking, security, monitoring, infrastructure as code and deployment. Use compatible client frameworks. Document why any hybrid design is necessary.
+- AI inference is an explicit exception across clouds. By default use only Amazon Bedrock hosted models or the direct Anthropic, OpenAI or Google Gemini APIs. Prefer official SDKs and avoid unnecessary gateways and wrappers. Choose the simplest option that meets quality, latency, privacy and reliability requirements.
+- Prioritize security, compliance, ease and speed of implementation, low migration effort, maintainability, performance, scalability and sustainable cost. Consider available credits and costs after they expire.
+- Audit existing dependencies before migrating. Consolidate incrementally where there is a measurable benefit. Preserve behavior, interfaces and data. Verify tests, builds and deployment checks and plan rollback. Respect project-specific constraints and surface conflicts. These defaults alone do not authorize a migration or production deployment.
