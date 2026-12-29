@@ -13,19 +13,19 @@ Trace an example configuration through the training launcher to trainers, parall
 
 [README](../../README.md) · [Engineering instructions](../../AGENTS.md)
 
-- [What is Halo](../../README.md#L28)
-- [Halo Competition](../../README.md#L43)
-- [Why Halo](../../README.md#L61)
-- [Latest updates](../../README.md#L81)
-- [Quick start](../../README.md#L116)
-- [Documentation](../../README.md#L241)
-- [Repository layout](../../README.md#L278)
-- [Benchmarks](../../README.md#L299)
-- [Parallelism](../../README.md#L364)
-- [Optimizations](../../README.md#L405)
-- [Built with AI](../../README.md#L446)
-- [Acknowledgments](../../README.md#L461)
-- [License](../../README.md#L490)
+- [What is Halo](../../README.md#what-is-halo)
+- [Halo Competition](../../README.md#halo-competition)
+- [Why Halo](../../README.md#why-halo)
+- [Latest updates](../../README.md#latest-updates)
+- [Quick start](../../README.md#quick-start)
+- [Documentation](../../README.md#documentation)
+- [Repository layout](../../README.md#repository-layout)
+- [Benchmarks](../../README.md#benchmarks)
+- [Parallelism](../../README.md#parallelism)
+- [Optimizations](../../README.md#optimizations)
+- [Built with AI](../../README.md#built-with-ai)
+- [Acknowledgments](../../README.md#acknowledgments)
+- [License](../../README.md#license)
 
 ## Evidence
 
