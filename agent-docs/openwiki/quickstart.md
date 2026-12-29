@@ -7,6 +7,16 @@ tags: [architecture, operations]
 
 # halo repository map
 
+## From training configuration to a recoverable run
+
+Start with the example configuration and trace the launcher into the trainer. Pair the parallelism layout with the hardware assumptions and kernel selection before interpreting throughput or memory use.
+
+### How to verify the change
+
+Compare a resumed run with an uninterrupted one at the same step. Check the configuration, data position and checkpoint ownership. CPU conventions alone cannot validate GPU kernels.
+
+[Implementation and test locations](source-index.md)
+
 Trace an example configuration through the training launcher to trainers, parallelism, kernels and callbacks. Review checkpoint tools and distinguish CPU checks from distributed benchmarks.
 
 ## Source guide
